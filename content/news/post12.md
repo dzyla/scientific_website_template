@@ -1,6 +1,6 @@
 ---
 title: "Daniel Joins as Our First Rotation Student"
-date: 2026-12-02
+date: 2026-11-23
 draft: false
 tags: ["news"]
 ---
