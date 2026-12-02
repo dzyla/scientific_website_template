@@ -22,15 +22,16 @@
             {{ with .ref }}{{ $url = relref $page . }}{{ end }}
             {{ if and (eq $url "") .url }}{{ $url = .url }}{{ end }}
             {{ $external := strings.HasPrefix $url "http" }}
+            {{ $invertDark := .icon_invert_dark }}
             <article class="resource-card">
               <h3>
                 {{ if $url }}
                   <a href="{{ $url }}" {{ if $external }}target="_blank" rel="noopener"{{ end }}>
-                    {{- with .icon }}<img src="{{ . | relURL }}" alt="" class="resource-card-icon" width="20" height="20" loading="lazy">{{ end -}}
+                    {{- with .icon }}<img src="{{ . | relURL }}" alt="" class="resource-card-icon{{ if $invertDark }} resource-card-icon--invert-dark{{ end }}" width="20" height="20" loading="lazy">{{ end -}}
                     {{ .title }}
                   </a>
                 {{ else }}
-                  {{- with .icon }}<img src="{{ . | relURL }}" alt="" class="resource-card-icon" width="20" height="20" loading="lazy">{{ end -}}
+                  {{- with .icon }}<img src="{{ . | relURL }}" alt="" class="resource-card-icon{{ if $invertDark }} resource-card-icon--invert-dark{{ end }}" width="20" height="20" loading="lazy">{{ end -}}
                   {{ .title }}
                 {{ end }}
               </h3>

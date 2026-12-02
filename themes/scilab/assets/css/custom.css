@@ -730,8 +730,12 @@
   display: inline-block !important;
   margin: 0 !important;
   vertical-align: middle !important;
-  border-radius: 50% !important;
+  border-radius: 0 !important;
+  object-fit: contain !important;
   flex-shrink: 0 !important;
+}
+[data-theme="dark"] .resource-card-icon--invert-dark {
+  filter: invert(1);
 }
 .resource-card p {
   margin: 0;
@@ -915,6 +919,18 @@
   box-shadow: var(--shadow-medium);
   margin: var(--s-xl) auto;
   max-width: 100%;
+}
+.prose figure.lab-img {
+  margin: var(--s-xl) 0;
+}
+.prose figure.lab-img img {
+  margin: 0 auto;
+}
+.prose figure.lab-img figcaption {
+  margin-top: var(--s-sm);
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--muted);
 }
 .prose blockquote {
   border-left: 4px solid var(--accent);

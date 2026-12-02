@@ -39,13 +39,18 @@ groups:
         url: "https://www.manuscript-search.org/"
         description: "Search the literature by abstract, title, or idea rather than keyword."
 
-  - title: "Infrastructure we use"
-    description: "External platforms and services supporting our daily research and lab operations."
+  - title: "Infrastructure & support"
+    description: "Platforms, hardware donations, and services supporting our daily research and lab operations."
     items:
       - title: "Zulip"
         url: "https://zulip.com/"
         icon: "images/zulip-icon-circle.svg"
         description: "Our lab communication is hosted on Zulip Cloud Standard, an organized team chat app designed for efficient communication."
+      - title: "AMD University Program"
+        url: "https://www.amd.com/en/corporate/university-program.html"
+        icon: "images/amd-icon.svg"
+        icon_invert_dark: true
+        description: "We are grateful to AMD for a hardware donation helping us optimize our pipelines and develop new cryo-EM processing software."
 
 # CU Anschutz School of Medicine shared resources. Instrument lists checked
 # against each facility's own page — see README before editing.
